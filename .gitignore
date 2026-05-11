@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.o
+*.bin
+testbigint_bin
+test_ipickl_bin
+test_str_bin
+test_crosscheck_c
+RCS/
+bashhist.local
